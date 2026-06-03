@@ -1,0 +1,252 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="is(h)ot Soest - Steak Döner, Pizza, Imbiss, Salate und Getränke. Frisch zubereitet, würzig und perfekt zum Mitnehmen.">
+  <title>is(h)ot Soest | Take Away Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kalam:wght@700&family=Knewave&family=Nunito+Sans:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-flames" aria-hidden="true">
+    <video
+      class="bg-flames__video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      disablepictureinpicture
+      poster="assets/texture-fire.png"
+    >
+      <source src="assets/flame-bg-1080.webm" type="video/webm">
+      <source src="assets/flame-bg-1080.mp4" type="video/mp4">
+    </video>
+    <div class="bg-flames__overlay"></div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#startseite" aria-label="is(h)ot Soest Startseite">
+          <img src="assets/logo-clean.png" alt="is(h)ot Soest Logo" width="160" height="98">
+        </a>
+
+        <nav class="pill-nav" aria-label="Hauptnavigation" data-pill-nav>
+          <ul class="pill-list">
+            <li><a class="active" href="#startseite">Startseite</a></li>
+            <li><a href="#speisekarte">Speisekarte</a></li>
+            <li><a href="#angebote">Angebote</a></li>
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <span class="pill-cursor" data-pill-cursor aria-hidden="true"></span>
+          </ul>
+        </nav>
+
+        <a class="phone-pill" href="tel:+4929219695797" aria-label="Telefonisch bestellen unter 02921 9 69 57 97">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.65 2.8a2 2 0 0 1-.45 2.11L8.04 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.3 1.84.52 2.8.65A2 2 0 0 1 22 16.92Z"/></svg>
+          <span>02921 - 9 69 57 97</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile Navigation" data-mobile-nav>
+        <a href="#startseite">Startseite</a>
+        <a href="#speisekarte">Speisekarte</a>
+        <a href="#angebote">Angebote</a>
+        <a href="#ueber-uns">Über uns</a>
+        <a class="mobile-phone" href="tel:+4929219695797">Jetzt anrufen</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="startseite" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <div class="friday-note">Jeden Freitag</div>
+            <p class="kicker">Frisch vom Grill</p>
+            <h1 id="hero-title">
+              <span>Steak</span>
+              <strong>Döner</strong>
+            </h1>
+            <p class="hero-text">Nur ausgewähltes Fleisch und täglich frisch zubereitet. Kräftiger Geschmack, saftig, hochwertig. Genau so, wie ein Döner sein muss.</p>
+            <a class="cta" href="#speisekarte">
+              <span>Unsere Speisekarte</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v8M11 2v8M9 2v20M17 2v20M15 2h4"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-visual reveal" style="--delay: .1s">
+            <img class="hero-food" src="assets/01_hero_steak_doener.png" alt="Steak Döner mit Salat, Tomaten und gegrilltem Fleisch">
+          </div>
+        </div>
+      </section>
+
+      <section class="features section" aria-label="Unsere Vorteile">
+        <div class="container feature-grid">
+          <article class="feature reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 34c1-10 12-10 12-24 8 7 10 14 7 22 3-2 5-5 5-9 6 8 4 19-5 22-8 3-18-1-19-11Z"/><path d="M22 43c-3-4-1-9 4-13 4 5 5 10 1 14"/></svg>
+            <h2>Saftiges <span>Steakfleisch</span></h2>
+            <p>Zart gegrillt und voller Geschmack.</p>
+          </article>
+          <article class="feature reveal" style="--delay: .06s">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 34c8-2 18-11 23-25 5 10 5 23-3 29-6 5-14 4-20-4Z"/><path d="M13 34c9-1 16-6 24-18"/></svg>
+            <h2>Täglich <span>frisch zubereitet</span></h2>
+            <p>Qualität, die man schmeckt.</p>
+          </article>
+          <article class="feature reveal" style="--delay: .12s">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 28c12 2 18-4 23-16 6 9 3 22-7 27-7 3-14 0-16-11Z"/><path d="M30 13c5 0 8 2 10 6"/></svg>
+            <h2>Scharf & würzig <span>echter Geschmack</span></h2>
+            <p>Für alle, die es heiß mögen.</p>
+          </article>
+          <article class="feature reveal" style="--delay: .18s">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 12h18l-3 31H18L15 12Z"/><path d="M13 12h22M20 5h13M23 5l-3 7M18 24h13"/></svg>
+            <h2>Passende <span>Getränke</span></h2>
+            <p>Die perfekte Ergänzung zu jedem Gericht.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-preview section" id="speisekarte" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-head menu-head reveal">
+            <p>Unsere</p>
+            <h2 id="menu-title">Speisekarte</h2>
+          </div>
+
+          <div class="menu-grid" aria-label="Speisekarten Kategorien">
+            <a class="menu-card reveal" href="#speisekarte" style="--delay: .02s">
+              <img src="assets/cat-doner-4k.jpg" alt="Döner Kategorie">
+              <span>Döner</span>
+            </a>
+            <a class="menu-card reveal" href="#speisekarte" style="--delay: .07s">
+              <img src="assets/cat-pizza-4k.jpg" alt="Pizza Kategorie">
+              <span>Pizza</span>
+            </a>
+            <a class="menu-card reveal" href="#speisekarte" style="--delay: .12s">
+              <img src="assets/cat-imbiss-4k.jpg" alt="Imbiss Kategorie">
+              <span>Imbiss</span>
+            </a>
+            <a class="menu-card reveal" href="#speisekarte" style="--delay: .17s">
+              <img src="assets/cat-salate-4k.jpg" alt="Salate Kategorie">
+              <span>Salate</span>
+            </a>
+            <a class="menu-card reveal" href="#speisekarte" style="--delay: .22s">
+              <img src="assets/cat-drinks-4k.jpg" alt="Getränke Kategorie">
+              <span>Getränke</span>
+            </a>
+          </div>
+
+          <div class="center-action reveal">
+            <a class="cta wide" href="#angebote">
+              <span>Zur vollständigen Speisekarte</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v8M11 2v8M9 2v20M17 2v20M15 2h4"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="offers section" id="angebote" aria-labelledby="offers-title">
+        <div class="container offers-grid">
+          <div class="section-head offers-head reveal">
+            <p>Unsere</p>
+            <h2 id="offers-title">Angebote</h2>
+            <span class="dashed-line" aria-hidden="true"></span>
+            <p class="section-copy">Leckere Gerichte zu unschlagbaren Preisen!</p>
+            <a class="cta compact" href="#startseite">
+              <span>Alle Angebote</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v8M11 2v8M9 2v20M17 2v20M15 2h4"/></svg>
+            </a>
+          </div>
+
+          <div class="deal-grid">
+            <article class="deal-card reveal" aria-label="Montag Pizza Tag, alle Pizzen 28 Zentimeter für 8 Euro">
+              <span class="deal-day">Montag</span>
+              <h3>Pizza Tag</h3>
+              <img src="assets/offer-pizza-4k.jpg" alt="Knusprige Pizza mit Gemüse">
+              <div class="price-strip"><span>Alle Pizzen Ø 28 cm</span><strong>8,00€</strong></div>
+            </article>
+            <article class="deal-card reveal" style="--delay: .08s" aria-label="Dienstag Nudel Tag, alle Nudelgerichte für 8 Euro 90">
+              <span class="deal-day">Dienstag</span>
+              <h3>Nudel Tag</h3>
+              <img src="assets/offer-pasta-4k.jpg" alt="Frische Pasta mit Sauce">
+              <div class="price-strip"><span>Alle Nudelgerichte</span><strong>8,90€</strong></div>
+            </article>
+            <article class="deal-card reveal" style="--delay: .16s" aria-label="Mittwoch Salat Tag, alle Salate für 7 Euro">
+              <span class="deal-day">Mittwoch</span>
+              <h3>Salat Tag</h3>
+              <img src="assets/offer-salad-4k.jpg" alt="Bunter frischer Salat">
+              <div class="price-strip"><span>Alle Salate</span><strong>7,00€</strong></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="ueber-uns" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <div class="section-head about-head">
+              <p>Über uns</p>
+              <h2 id="about-title">Qualität, die man schmeckt!</h2>
+            </div>
+            <p>Bei is(h)ot steht Qualität an erster Stelle. Nur die besten Zutaten, täglich frisch zubereitet und mit Leidenschaft für guten Geschmack.</p>
+            <p>Überzeuge dich selbst und genieße Take Away, der heiß, frisch und ehrlich schmeckt.</p>
+            <a class="cta compact" href="tel:+4929219695797">
+              <span>Mehr über uns</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v8M11 2v8M9 2v20M17 2v20M15 2h4"/></svg>
+            </a>
+          </div>
+          <div class="store-frame reveal" style="--delay: .1s">
+            <img src="assets/10_ueber_uns_restaurant_aussen.png" alt="Außenansicht des is(h)ot Restaurants in Soest">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <section>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-5.1 7-12A7 7 0 0 0 5 10c0 6.9 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <div>
+            <h2>Adresse</h2>
+            <p>Herzog Adolf Weg 9<br>59494 Soest</p>
+          </div>
+        </section>
+        <section>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg>
+          <div>
+            <h2>Öffnungszeiten</h2>
+            <p>So. - Do.: 12:00 - 22:00 Uhr<br>Fr. - Sa.: 12:00 - 23:00 Uhr</p>
+          </div>
+        </section>
+        <section>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.65 2.8a2 2 0 0 1-.45 2.11L8.04 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.3 1.84.52 2.8.65A2 2 0 0 1 22 16.92Z"/></svg>
+          <div>
+            <h2>Bestellung</h2>
+            <p><a href="tel:+4929219695797">02921 - 9 69 57 97</a></p>
+          </div>
+        </section>
+        <section>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z"/><circle cx="12" cy="12" r="3.4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <div>
+            <h2>Folge uns</h2>
+            <p><a href="#" aria-label="Instagram ishot Soest">@ishot_soest</a><br><a href="#" aria-label="Facebook is(h)ot Soest">is(h)ot Soest</a></p>
+          </div>
+        </section>
+      </div>
+      <div class="container legal">
+        <span>© 2024 is(h)ot Soest</span>
+        <a href="#">Datenschutz</a>
+        <a href="#">Impressum</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

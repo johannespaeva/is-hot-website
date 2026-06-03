@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local Node toolchain (bundled in repo dir)
+.tools/
+
+# Logs
+*.log
+
+# Screenshots / scratch
+temporary screenshots/
+
+# Original 8K/H.265 source video — too large for GitHub (>100MB).
+# The web-ready transcodes (flame-bg-1080.mp4 / .webm) are committed instead.
+assets/flame-animated-background.mp4
+
+# OS / editor
+.DS_Store
+Thumbs.db

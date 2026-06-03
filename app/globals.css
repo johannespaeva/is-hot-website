@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Knewave", "Kalam", "Brush Script MT", cursive;
+  --font-sans: "Nunito Sans", "Segoe UI", system-ui, sans-serif;
+  --background: 0 0% 1%;
+  --foreground: 0 0% 100%;
+  --border: 14 100% 54%;
+  --input: 14 100% 54%;
+  --ring: 14 100% 54%;
+  --primary: 14 100% 54%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 24 100% 58%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 0 0% 10%;
+  --muted-foreground: 0 0% 72%;
+  --accent: 24 100% 58%;
+  --accent-foreground: 0 0% 100%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  margin: 0;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
